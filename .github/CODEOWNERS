@@ -1,0 +1,9 @@
+# Quem é responsável por revisar cada parte do repositório.
+# O GitHub pede a revisão dessas pessoas automaticamente quando um PR mexe nesses arquivos.
+# Num projeto de verdade, coloque aqui o usuário do dev (ou do time) que precisa aprovar.
+
+# Tudo no repositório:
+*                     @viniciagoes
+
+# As automações merecem atenção especial:
+/.github/workflows/   @viniciagoes
