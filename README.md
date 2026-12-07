@@ -36,6 +36,10 @@ Cada capítulo leva uns 5 minutos.
 9. [Usando IA com Git](docs/09-ia-e-git.md): onde o olho humano faz diferença
 10. [Cola](docs/10-cola.md): comandos e frases prontas para pedir à IA
 
+### Indo além
+
+11. [Issues](docs/11-issues.md): a comanda do pedido
+
 E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranha.
 
 ## 👀 Explore este repositório
@@ -45,6 +49,7 @@ E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranh
 | Commits pequenos com boas mensagens | [Commits da `dev`](https://github.com/viniciagoes/vibecoding_with_git/commits/dev) |
 | As branches fixas e as de tarefa | [Branches](https://github.com/viniciagoes/vibecoding_with_git/branches) |
 | Um PR de verdade: descrição, revisão, checks | [Pull requests](https://github.com/viniciagoes/vibecoding_with_git/pulls?q=is%3Apr): procure **"docs: guia inicial de Git para vibe coders"** |
+| Um problema anotado e resolvido por PR | [Issue #8](https://github.com/viniciagoes/vibecoding_with_git/issues/8) e [PR #9](https://github.com/viniciagoes/vibecoding_with_git/pull/9) |
 | Os fiscais automáticos rodando | [Actions](https://github.com/viniciagoes/vibecoding_with_git/actions) |
 | As regras que a IA segue neste repo | [AGENTS.md](AGENTS.md) e [CLAUDE.md](CLAUDE.md) |
 | O modelo de descrição de PR | [.github/pull_request_template.md](.github/pull_request_template.md) |
