@@ -60,7 +60,7 @@ E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranh
 | Quem precisa aprovar cada parte | [.github/CODEOWNERS](.github/CODEOWNERS) |
 | O que o Git nunca deve guardar | [.gitignore](.gitignore) |
 
-## As 8 regras que mais importam
+## As 9 regras que mais importam
 
 1. **Uma tarefa = uma branch**, sempre criada a partir da `dev` atualizada.
 2. **Commite em pontos importantes**, com mensagens que explicam o que mudou.
@@ -69,7 +69,8 @@ E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranh
 5. **Espere a aprovação do dev para fazer merge**, mesmo que o botão deixe.
 6. **Check vermelho ❌ = não está pronto.**
 7. **Confira o que a IA fez** antes de cada commit: branch certa, arquivos certos, nada estranho.
-8. **Errou depois do push? Use revert**, nunca `reset --hard` ou `--force` ([capítulo 13](docs/13-desfazendo-com-seguranca.md)).
+8. **Proteja `main`, `hom` e `dev`** para que ninguém, nem a IA, consiga pular o PR ([capítulo 12](docs/12-protecao-de-branches.md)).
+9. **Errou depois do push? Use revert**, nunca `reset --hard` ou `--force` ([capítulo 13](docs/13-desfazendo-com-seguranca.md)).
 
 Detalhes e outras regras no [capítulo 8](docs/08-regras-de-ouro.md).
 
