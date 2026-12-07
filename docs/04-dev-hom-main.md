@@ -37,6 +37,9 @@ feature/sua-tarefa ──PR──▶ dev ──PR──▶ hom ──PR──▶
 
 - Na [aba Branches](https://github.com/viniciagoes/vibecoding_with_git/branches) estão `dev`, `hom` e `main`.
 - Este repo tem uma Action que **impede atalhos**: PR para `hom` só pode vir da `dev`, e PR para `main` só pode vir da `hom` (ou de um `hotfix/`). Veja o arquivo [conferir-caminho-do-pr.yml](../.github/workflows/conferir-caminho-do-pr.yml).
+- **Compare dois PRs de verdade:**
+  - ❌ [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) tentou levar a `dev` direto para a `main`, pulando a degustação. A Action bloqueou: veja o ❌ em *Conferir caminho do PR*.
+  - ✅ [PR #3](https://github.com/viniciagoes/vibecoding_with_git/pull/3) fez o caminho certo, da `dev` para a `hom`.
 - Repare que a página inicial do repositório mostra a `main`. Uma novidade só aparece lá depois de passar por `dev` e `hom`.
 
 ## ⚠️ Cuidado

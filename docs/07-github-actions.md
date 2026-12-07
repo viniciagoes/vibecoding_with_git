@@ -50,6 +50,8 @@ Este repo tem dois fiscais:
 
 Abra a [aba Actions](https://github.com/viniciagoes/vibecoding_with_git/actions) para ver cada execução.
 
+**Um fiscal em ação:** o [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) tentou levar a `dev` direto para a `main`. Role até o fim dele e veja o ❌ em *Conferir caminho do PR*. Clique em *Details* e leia a mensagem: ela explica o erro e o que fazer. É assim que se lê uma Action que falhou.
+
 **Experimente:** crie uma branch, quebre um link de propósito em algum `.md`, abra um PR para a `dev` e veja o fiscal reclamar ❌. Depois conserte e veja ficar ✅.
 
 ## ⚠️ Cuidado
