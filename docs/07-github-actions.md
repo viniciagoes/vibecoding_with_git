@@ -27,7 +27,7 @@ O fiscal robô pode pendurar uma placa vermelha na porta: "este prato não passo
 
 Sozinha, uma Action é só a placa. O botão de merge continua funcionando mesmo com ❌. Para virar uma porta trancada, o repositório precisa de uma **regra de proteção de branch** dizendo "só aceite o merge se estas verificações estiverem ✅".
 
-Neste repositório isso aconteceu de verdade: o [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) ficou ❌ e foi mergeado mesmo assim.
+Neste repositório isso aconteceu de verdade: o [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) ficou ❌ e foi mergeado mesmo assim. Depois ligamos a trava, e o mesmo atalho foi barrado no [PR #11](https://github.com/viniciagoes/vibecoding_with_git/pull/11). Veja o [capítulo 12](12-protecao-de-branches.md).
 
 ## Como é uma Action por dentro
 
