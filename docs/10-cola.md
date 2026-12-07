@@ -14,6 +14,17 @@
 | desfazer mudanças não salvas de UM arquivo | `git restore caminho/do/arquivo` | "Desfaça as mudanças não commitadas só no arquivo X" |
 | apagar branch já mergeada | `git branch -d nome` | "Liste minhas branches locais que já foram mergeadas na `dev`" |
 
+## 🚫 Não rode sem o dev do lado
+
+| Comando | Por quê |
+|---|---|
+| `git push --force` | sobrescreve o histórico no GitHub; pode apagar trabalho dos outros |
+| `git reset --hard` | apaga mudanças não commitadas, sem volta |
+| `git clean -fd` | apaga arquivos novos não salvos, sem volta |
+| `git checkout .` ou `git restore .` | descarta **todas** as mudanças não commitadas |
+| `git rebase` | reescreve o histórico; ótimo nas mãos certas |
+| `git branch -D` | apaga uma branch mesmo sem merge |
+
 ## Frase pronta para começar qualquer sessão com IA
 
 > "Antes de qualquer coisa: me diga em qual branch estamos, rode `git status` e confirme que não há mudanças pendentes. Siga as regras do AGENTS.md. Trabalhe só na branch `feature/X`, faça commits pequenos a cada etapa que funcionar, e não faça push, merge nem crie branches novas sem me perguntar."
