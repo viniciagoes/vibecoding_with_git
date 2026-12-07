@@ -78,4 +78,4 @@ Pelo site: **Settings → Rules → Rulesets → New ruleset → New branch rule
 
 ---
 
-Anterior: [11. Issues](11-issues.md) · Voltar para o [início](../README.md)
+Anterior: [11. Issues](11-issues.md) · Próximo: [13. Desfazendo com segurança](13-desfazendo-com-seguranca.md)

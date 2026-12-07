@@ -27,6 +27,7 @@ Palavras que você vai ouvir do dev, explicadas em uma linha.
 | **Pull Request (PR)** | pedido para juntar sua branch em outra, com revisão. |
 | **Push** | enviar seus commits do seu computador para o GitHub. |
 | **Rebase** | reescrever o histórico de uma branch; avançado, deixe com o dev. |
+| **Revert** | desfazer um commit criando outro que faz o contrário; a "errata". Não apaga nada. |
 | **Repositório (repo)** | a pasta do projeto mais todo o histórico dela. |
 | **Review** | a revisão que alguém faz no seu PR antes de aprovar. |
 | **Staging (área)** | onde ficam as mudanças escolhidas para o próximo commit (`git add`). |
