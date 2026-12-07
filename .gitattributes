@@ -1,0 +1,3 @@
+# Scripts de shell sempre com final de linha no padrão Linux,
+# senão quebram quando alguém clona no Windows.
+*.sh text eol=lf

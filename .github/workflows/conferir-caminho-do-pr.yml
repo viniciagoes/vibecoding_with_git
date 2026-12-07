@@ -1,0 +1,38 @@
+# Fiscal automático nº 2: garante que as mudanças sigam o caminho dev → hom → main.
+#
+#   PR para hom   só pode vir da dev
+#   PR para main  só pode vir da hom (ou de uma branch hotfix/..., para emergências)
+#
+# Pense num restaurante onde nenhum prato chega ao salão sem passar pela degustação.
+
+name: Conferir caminho do PR
+
+on:
+  pull_request:
+    branches: [hom, main]
+
+permissions: {}
+
+jobs:
+  caminho:
+    name: Caminho dev → hom → main
+    runs-on: ubuntu-latest
+    steps:
+      - name: Conferir origem e destino
+        env:
+          ORIGEM: ${{ github.head_ref }} # a branch que quer entrar
+          DESTINO: ${{ github.base_ref }} # a branch que vai receber
+        run: |
+          echo "Este PR quer levar '$ORIGEM' para '$DESTINO'."
+
+          if [ "$DESTINO" = "hom" ] && [ "$ORIGEM" != "dev" ]; then
+            echo "❌ PR para 'hom' só pode vir da 'dev'. Abra seu PR para a 'dev'."
+            exit 1
+          fi
+
+          if [ "$DESTINO" = "main" ] && [ "$ORIGEM" != "hom" ] && [[ "$ORIGEM" != hotfix/* ]]; then
+            echo "❌ PR para 'main' só pode vir da 'hom' (ou de um 'hotfix/...' combinado com o dev)."
+            exit 1
+          fi
+
+          echo "✅ Caminho certo."

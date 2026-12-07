@@ -1,0 +1,29 @@
+# Arquivos que o Git deve IGNORAR: nunca entram no histórico.
+# Pense numa lista de "isso não vai para o livro de receitas":
+# embalagens vazias, rascunhos e, principalmente, a chave do cofre.
+
+# --- Segredos: NUNCA commite ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- Dependências e arquivos gerados (dá para recriar a qualquer momento) ---
+node_modules/
+dist/
+build/
+.next/
+__pycache__/
+.venv/
+
+# --- Lixo do sistema e de editores ---
+.DS_Store
+Thumbs.db
+.idea/
+
+# --- Logs ---
+*.log
+
+# --- Configurações locais das ferramentas de IA (são só suas) ---
+.claude/settings.local.json
