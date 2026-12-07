@@ -58,4 +58,4 @@ Na [lista de commits da `dev`](https://github.com/viniciagoes/vibecoding_with_gi
 
 ---
 
-Anterior: [12. Proteção de branches](12-protecao-de-branches.md) · Voltar para o [início](../README.md)
+Anterior: [12. Proteção de branches](12-protecao-de-branches.md) · Próximo: [14. Tags e releases](14-tags-e-releases.md)
