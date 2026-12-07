@@ -1,0 +1,48 @@
+# 4. dev, hom e main: cozinha de testes, degustação e salão
+
+## 🧠 A analogia
+
+Num bom restaurante, um prato novo não vai direto para o cliente:
+
+1. **Cozinha de testes (`dev`)**: onde as receitas novas de todo mundo se encontram pela primeira vez. Pode dar errado. É para isso que ela existe.
+2. **Degustação (`hom`)**: o chef e o dono provam como se fossem clientes. "Hom" vem de **homologação**, que quer dizer "aprovar".
+3. **Salão (`main`)**: o que o cliente de verdade come. É a **produção**. Aqui não se improvisa.
+
+## 📖 O que é
+
+São branches fixas, que nunca são apagadas. Cada uma costuma estar ligada a uma versão do sistema no ar:
+
+| Branch | Ambiente | Quem usa | Pode quebrar? |
+|---|---|---|---|
+| `dev` | desenvolvimento | a equipe | às vezes, e tudo bem |
+| `hom` | homologação | quem testa e aprova | não deveria |
+| `main` | produção | os clientes | **nunca** |
+
+> ⚠️ **Confusão comum:** o ambiente de homologação também é chamado de **"staging"**. Não tem nada a ver com a *staging area* do `git add` (capítulo 2). Mesma palavra, coisas diferentes.
+
+## O caminho de uma mudança
+
+```
+feature/sua-tarefa ──PR──▶ dev ──PR──▶ hom ──PR──▶ main
+      (você)           (dev revisa)  (alguém testa)  (vai pro ar)
+```
+
+- Você **só** abre PR da sua branch para a `dev`.
+- Quem leva `dev → hom → main` normalmente é o desenvolvedor (ou alguém que ele combinar).
+- Ninguém commita direto em `dev`, `hom` ou `main`.
+
+**E se algo quebrar em produção?** Existe o **hotfix**: uma branch `hotfix/...` criada a partir da `main` para uma correção urgente. É decisão do dev, nunca da IA.
+
+## 👀 Veja neste repositório
+
+- Na [aba Branches](https://github.com/viniciagoes/vibecoding_with_git/branches) estão `dev`, `hom` e `main`.
+- Este repo tem uma Action que **impede atalhos**: PR para `hom` só pode vir da `dev`, e PR para `main` só pode vir da `hom` (ou de um `hotfix/`). Veja o arquivo [conferir-caminho-do-pr.yml](../.github/workflows/conferir-caminho-do-pr.yml).
+- Repare que a página inicial do repositório mostra a `main`. Uma novidade só aparece lá depois de passar por `dev` e `hom`.
+
+## ⚠️ Cuidado
+
+Nem todo projeto usa esses nomes. Alguns usam `develop`, `staging`, `master`; alguns só têm a `main`. **Pergunte ao dev qual é o fluxo do projeto** antes de começar e escreva a resposta nas instruções da IA ([AGENTS.md](../AGENTS.md)).
+
+---
+
+Anterior: [3. Branches](03-branches.md) · Próximo: [5. Pull Requests](05-pull-requests.md)
