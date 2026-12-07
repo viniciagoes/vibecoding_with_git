@@ -60,6 +60,29 @@ Conflito é onde a IA mais erra com confiança. Ela pode "resolver" apagando o t
 
 Quando o PR deste guia foi aceito, o merge entrou no [histórico da `dev`](https://github.com/viniciagoes/vibecoding_with_git/commits/dev). Os commits da branch `docs/guia-inicial` passaram a fazer parte dela.
 
+### Um conflito de verdade
+
+Dois PRs foram abertos ao mesmo tempo, saindo do mesmo ponto da `dev`. Cada um adicionava uma "regra 8" no mesmo lugar do README:
+
+- [PR #16](https://github.com/viniciagoes/vibecoding_with_git/pull/16): "8. Proteja `main`, `hom` e `dev`". Entrou primeiro, sem problema.
+- [PR #17](https://github.com/viniciagoes/vibecoding_with_git/pull/17): "8. Errou depois do push? Use revert". Quando chegou a vez dele, o GitHub avisou: *This branch has conflicts that must be resolved*.
+
+Para resolver, trouxemos a `dev` para dentro da branch do #17 (`git merge origin/dev`), e o Git mostrou:
+
+```
+<<<<<<< HEAD
+8. **Errou depois do push? Use revert**, ...
+=======
+8. **Proteja `main`, `hom` e `dev`** ...
+>>>>>>> origin/dev
+```
+
+As duas regras eram boas e não se contradiziam. Então a resolução foi **manter as duas**: proteger virou a 8, revert virou a 9, e o título mudou para "As 9 regras". Escolher só uma teria apagado o trabalho do outro PR.
+
+No #17, veja o comentário explicando a decisão e, na aba *Commits*, o commit `merge: resolve conflito nas regras do README...`.
+
+> 💡 Repare que não foi preciso abrir outro PR, nem usar `--force`. O conflito foi resolvido **na própria branch**, com um commit a mais.
+
 ---
 
 Anterior: [5. Pull Requests](05-pull-requests.md) · Próximo: [7. GitHub Actions](07-github-actions.md)
