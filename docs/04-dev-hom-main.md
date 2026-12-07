@@ -36,11 +36,22 @@ feature/sua-tarefa ──PR──▶ dev ──PR──▶ hom ──PR──▶
 ## 👀 Veja neste repositório
 
 - Na [aba Branches](https://github.com/viniciagoes/vibecoding_with_git/branches) estão `dev`, `hom` e `main`.
-- Este repo tem uma Action que **impede atalhos**: PR para `hom` só pode vir da `dev`, e PR para `main` só pode vir da `hom` (ou de um `hotfix/`). Veja o arquivo [conferir-caminho-do-pr.yml](../.github/workflows/conferir-caminho-do-pr.yml).
+- Este repo tem uma Action que **avisa sobre atalhos**: ela fica ❌ se um PR para `hom` não vier da `dev`, ou se um PR para `main` não vier da `hom` (ou de um `hotfix/`). Veja o arquivo [conferir-caminho-do-pr.yml](../.github/workflows/conferir-caminho-do-pr.yml).
 - **Compare dois PRs de verdade:**
-  - ❌ [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) tentou levar a `dev` direto para a `main`, pulando a degustação. A Action bloqueou: veja o ❌ em *Conferir caminho do PR*.
+  - ❌ [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) tentou levar a `dev` direto para a `main`, pulando a degustação. A Action avisou com ❌ em *Conferir caminho do PR*... **e o merge foi feito mesmo assim.** Na época, nada no repositório transformava esse aviso numa trava.
   - ✅ [PR #3](https://github.com/viniciagoes/vibecoding_with_git/pull/3) fez o caminho certo, da `dev` para a `hom`.
+- Esse erro do guia foi registrado na [Issue #8](https://github.com/viniciagoes/vibecoding_with_git/issues/8) e corrigido por um PR. É o fluxo funcionando: alguém percebe um problema, anota, e a correção passa pela revisão.
 - Repare que a página inicial do repositório mostra a `main`. Uma novidade só aparece lá depois de passar por `dev` e `hom`.
+
+## "Minha dev está X commits atrás da main?!"
+
+Se você abrir a `dev` no GitHub, pode ver um aviso como *This branch is 4 commits behind main*. Calma: **o conteúdo é o mesmo.**
+
+Toda vez que um PR de promoção é mergeado (`dev → hom`, `hom → main`), o GitHub cria um **commit de merge**, uma espécie de assinatura dizendo "isto entrou aqui, nesta data". Essa assinatura existe só na branch que recebeu. Na cozinha, é o maître assinando o livro do salão: "prato aprovado e servido em 7/12". O livro da cozinha de testes não tem essa assinatura, mas as receitas são idênticas.
+
+- É normal e não quebra nada.
+- Alguns times fazem de vez em quando um PR `main → dev` (chamado de *back-merge*) para deixar os históricos iguais. É decisão do dev.
+- **Não deixe a IA "consertar" isso com `reset` ou `--force`.** Não há nada quebrado para consertar.
 
 ## ⚠️ Cuidado
 

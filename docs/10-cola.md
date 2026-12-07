@@ -12,6 +12,8 @@
 | atualizar minha branch | `git fetch` e `git merge origin/dev` | "Traga as novidades da `dev` para a minha branch e me avise se houver conflito" |
 | ver o histórico | `git log --oneline` | "Resuma os últimos 10 commits" |
 | desfazer mudanças não salvas de UM arquivo | `git restore caminho/do/arquivo` | "Desfaça as mudanças não commitadas só no arquivo X" |
+| desfazer algo que já foi enviado ou mergeado | `git revert <commit>`, ou o botão **Revert** do PR | "Desfaça o PR #N com revert, num PR novo. Não use reset nem --force" |
+| marcar uma versão publicada | `gh release create v1.1.0 --target main --generate-notes` | "Rascunhe as notas da próxima release e sugira o número da versão. Não publique." |
 | apagar branch já mergeada | `git branch -d nome` | "Liste minhas branches locais que já foram mergeadas na `dev`" |
 
 ## 🚫 Não rode sem o dev do lado
@@ -35,4 +37,4 @@
 
 ---
 
-Anterior: [9. Usando IA com Git](09-ia-e-git.md) · Veja também: [Glossário](glossario.md)
+Anterior: [9. Usando IA com Git](09-ia-e-git.md) · Próximo: [11. Issues](11-issues.md) · Veja também: [Glossário](glossario.md)

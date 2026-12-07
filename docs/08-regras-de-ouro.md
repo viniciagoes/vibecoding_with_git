@@ -27,7 +27,7 @@ O dev não é um obstáculo: é o chef que garante que nada cru chegue ao salão
 ## Comunicação
 
 14. **Na dúvida, pergunte antes.** 5 minutos de pergunta economizam 2 horas desfazendo.
-15. **Errou? Avise rápido.** Todo mundo já fez um push errado. O problema é esconder.
+15. **Errou? Avise rápido.** Todo mundo já fez um push errado. O problema é esconder. Para desfazer o que já foi enviado, use **revert** ([capítulo 13](13-desfazendo-com-seguranca.md)).
 16. **Nunca use `--force` ou `reset --hard` sem o dev do lado.** São os comandos que apagam trabalho de verdade. Veja a lista completa na [cola](10-cola.md).
 
 ## O que o dev agradece

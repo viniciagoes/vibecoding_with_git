@@ -25,6 +25,10 @@ Isso é um **Pull Request (PR)**: um pedido formal para juntar a sua branch em o
 - **Com prints ou vídeo** quando mexer em tela.
 - **Honesto sobre a IA.** "Essa parte a IA fez e eu não entendi bem" ajuda (muito) o revisor a saber onde olhar.
 
+## Antes do PR: a Issue
+
+Muitas vezes o trabalho começa antes do código, com uma **Issue**: o pedido ou problema anotado no GitHub, como a comanda de um restaurante. Aí o PR diz qual Issue resolve. Veja o [capítulo 11](11-issues.md).
+
 ## Depois de abrir
 
 1. **Espere.** O dev pode comentar ou pedir mudanças.
