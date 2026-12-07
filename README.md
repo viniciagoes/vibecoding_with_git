@@ -41,6 +41,7 @@ Cada capítulo leva uns 5 minutos.
 11. [Issues](docs/11-issues.md): a comanda do pedido
 12. [Proteção de branches](docs/12-protecao-de-branches.md): a porta trancada
 13. [Desfazendo com segurança](docs/13-desfazendo-com-seguranca.md): a errata
+14. [Tags e releases](docs/14-tags-e-releases.md): as edições do cardápio
 
 E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranha.
 
@@ -54,6 +55,8 @@ E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranh
 | Um problema anotado e resolvido por PR | [Issue #8](https://github.com/viniciagoes/vibecoding_with_git/issues/8) e [PR #9](https://github.com/viniciagoes/vibecoding_with_git/pull/9) |
 | O mesmo atalho com e sem trava | [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) (mergeado com ❌) e [PR #11](https://github.com/viniciagoes/vibecoding_with_git/pull/11) (bloqueado) |
 | Um erro desfeito sem apagar o histórico | [PR #13](https://github.com/viniciagoes/vibecoding_with_git/pull/13) (o erro) e [PR #14](https://github.com/viniciagoes/vibecoding_with_git/pull/14) (o revert) |
+| Dois PRs em conflito e a resolução | [PR #16](https://github.com/viniciagoes/vibecoding_with_git/pull/16) e [PR #17](https://github.com/viniciagoes/vibecoding_with_git/pull/17) |
+| As versões publicadas do guia | [Releases](https://github.com/viniciagoes/vibecoding_with_git/releases) |
 | Os fiscais automáticos rodando | [Actions](https://github.com/viniciagoes/vibecoding_with_git/actions) |
 | As regras que a IA segue neste repo | [AGENTS.md](AGENTS.md) e [CLAUDE.md](CLAUDE.md) |
 | O modelo de descrição de PR | [.github/pull_request_template.md](.github/pull_request_template.md) |

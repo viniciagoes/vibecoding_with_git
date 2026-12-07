@@ -32,7 +32,9 @@ Palavras que você vai ouvir do dev, explicadas em uma linha.
 | **Review** | a revisão que alguém faz no seu PR antes de aprovar. |
 | **Staging (área)** | onde ficam as mudanças escolhidas para o próximo commit (`git add`). |
 | **Staging (ambiente)** | outro nome para homologação. Mesma palavra, outra coisa. |
-| **Tag** | uma etiqueta num commit, normalmente para marcar versões (`v1.0.0`). |
+| **Release** | o lançamento de uma versão no GitHub: uma tag mais as notas do que mudou. |
+| **SemVer** | o padrão de número de versão `MAIOR.MENOR.CORREÇÃO`, como `1.1.0`. |
+| **Tag** | uma etiqueta fixa num commit, normalmente para marcar versões (`v1.0.0`). |
 
 ---
 
