@@ -67,5 +67,5 @@ Detalhes e outras regras no [capítulo 8](docs/08-regras-de-ouro.md).
 
 1. **Seu primeiro PR:** faça um fork, crie uma branch a partir da `dev`, adicione seu nome no fim deste README, commit, push e abra um PR para a `dev`. Siga o [CONTRIBUTING.md](CONTRIBUTING.md).
 2. **Veja o fiscal reclamar:** numa branch, quebre um link de propósito em algum `.md` e abra um PR. A Action vai ficar ❌.
-3. **Tente pular etapas:** abra um PR da sua branch direto para a `main`. A Action de caminho vai bloquear.
+3. **Tente pular etapas:** abra um PR da sua branch direto para a `main`. A Action de caminho vai ficar ❌ para avisar que o caminho está errado.
 4. **Ensine sua IA:** copie o [AGENTS.md](AGENTS.md) para o seu projeto e mostre para o dev do seu time.
