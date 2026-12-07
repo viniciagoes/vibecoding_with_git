@@ -18,6 +18,7 @@ Palavras que você vai ouvir do dev, explicadas em uma linha.
 | **HEAD** | "onde você está agora" no histórico. |
 | **Homologação (`hom`)** | ambiente onde se testa e aprova antes de ir para produção. |
 | **Hotfix** | correção urgente feita direto a partir da produção. |
+| **Issue** | um pedido, problema ou ideia anotado no GitHub, com número e conversa; a "comanda". |
 | **Merge** | juntar o trabalho de uma branch em outra. |
 | **`origin`** | o nome padrão da cópia do repositório que está no GitHub. |
 | **Produção (`main`)** | a versão que os usuários de verdade estão usando. |
