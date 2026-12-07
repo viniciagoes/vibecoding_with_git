@@ -22,6 +22,7 @@ Palavras que você vai ouvir do dev, explicadas em uma linha.
 | **Merge** | juntar o trabalho de uma branch em outra. |
 | **`origin`** | o nome padrão da cópia do repositório que está no GitHub. |
 | **Produção (`main`)** | a versão que os usuários de verdade estão usando. |
+| **Proteção de branch** (*ruleset*) | regras que trancam uma branch: só entra por PR, só com verificações ✅. |
 | **Pull** | trazer as mudanças do GitHub para o seu computador. |
 | **Pull Request (PR)** | pedido para juntar sua branch em outra, com revisão. |
 | **Push** | enviar seus commits do seu computador para o GitHub. |

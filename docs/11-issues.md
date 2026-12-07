@@ -78,4 +78,4 @@ gh issue view 8              # mostra a Issue #8
 
 ---
 
-Anterior: [10. Cola](10-cola.md) · Voltar para o [início](../README.md)
+Anterior: [10. Cola](10-cola.md) · Próximo: [12. Proteção de branches](12-protecao-de-branches.md)
