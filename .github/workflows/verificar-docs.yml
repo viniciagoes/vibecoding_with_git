@@ -1,0 +1,25 @@
+# Fiscal automático nº 1: confere se nenhum link entre os arquivos .md está quebrado.
+
+name: Verificar documentação
+
+# QUANDO rodar: em todo PR e em todo push nas branches fixas.
+on:
+  pull_request:
+  push:
+    branches: [dev, hom, main]
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    name: Links internos
+    # ONDE rodar: num computador emprestado pelo GitHub.
+    runs-on: ubuntu-latest
+    # O QUE fazer, em ordem:
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v5
+
+      - name: Conferir os links
+        run: bash scripts/verificar-links.sh
