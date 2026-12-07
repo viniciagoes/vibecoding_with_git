@@ -36,6 +36,13 @@ Cada capítulo leva uns 5 minutos.
 9. [Usando IA com Git](docs/09-ia-e-git.md): onde o olho humano faz diferença
 10. [Cola](docs/10-cola.md): comandos e frases prontas para pedir à IA
 
+### Indo além
+
+11. [Issues](docs/11-issues.md): a comanda do pedido
+12. [Proteção de branches](docs/12-protecao-de-branches.md): a porta trancada
+13. [Desfazendo com segurança](docs/13-desfazendo-com-seguranca.md): a errata
+14. [Tags e releases](docs/14-tags-e-releases.md): as edições do cardápio
+
 E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranha.
 
 ## 👀 Explore este repositório
@@ -45,13 +52,18 @@ E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranh
 | Commits pequenos com boas mensagens | [Commits da `dev`](https://github.com/viniciagoes/vibecoding_with_git/commits/dev) |
 | As branches fixas e as de tarefa | [Branches](https://github.com/viniciagoes/vibecoding_with_git/branches) |
 | Um PR de verdade: descrição, revisão, checks | [Pull requests](https://github.com/viniciagoes/vibecoding_with_git/pulls?q=is%3Apr): procure **"docs: guia inicial de Git para vibe coders"** |
+| Um problema anotado e resolvido por PR | [Issue #8](https://github.com/viniciagoes/vibecoding_with_git/issues/8) e [PR #9](https://github.com/viniciagoes/vibecoding_with_git/pull/9) |
+| O mesmo atalho com e sem trava | [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) (mergeado com ❌) e [PR #11](https://github.com/viniciagoes/vibecoding_with_git/pull/11) (bloqueado) |
+| Um erro desfeito sem apagar o histórico | [PR #13](https://github.com/viniciagoes/vibecoding_with_git/pull/13) (o erro) e [PR #14](https://github.com/viniciagoes/vibecoding_with_git/pull/14) (o revert) |
+| Dois PRs em conflito e a resolução | [PR #16](https://github.com/viniciagoes/vibecoding_with_git/pull/16) e [PR #17](https://github.com/viniciagoes/vibecoding_with_git/pull/17) |
+| As versões publicadas do guia | [Releases](https://github.com/viniciagoes/vibecoding_with_git/releases) |
 | Os fiscais automáticos rodando | [Actions](https://github.com/viniciagoes/vibecoding_with_git/actions) |
 | As regras que a IA segue neste repo | [AGENTS.md](AGENTS.md) e [CLAUDE.md](CLAUDE.md) |
 | O modelo de descrição de PR | [.github/pull_request_template.md](.github/pull_request_template.md) |
 | Quem precisa aprovar cada parte | [.github/CODEOWNERS](.github/CODEOWNERS) |
 | O que o Git nunca deve guardar | [.gitignore](.gitignore) |
 
-## As 7 regras que mais importam
+## As 9 regras que mais importam
 
 1. **Uma tarefa = uma branch**, sempre criada a partir da `dev` atualizada.
 2. **Commite em pontos importantes**, com mensagens que explicam o que mudou.
@@ -60,6 +72,8 @@ E o [glossário](docs/glossario.md), para quando o dev falar uma palavra estranh
 5. **Espere a aprovação do dev para fazer merge**, mesmo que o botão deixe.
 6. **Check vermelho ❌ = não está pronto.**
 7. **Confira o que a IA fez** antes de cada commit: branch certa, arquivos certos, nada estranho.
+8. **Proteja `main`, `hom` e `dev`** para que ninguém, nem a IA, consiga pular o PR ([capítulo 12](docs/12-protecao-de-branches.md)).
+9. **Errou depois do push? Use revert**, nunca `reset --hard` ou `--force` ([capítulo 13](docs/13-desfazendo-com-seguranca.md)).
 
 Detalhes e outras regras no [capítulo 8](docs/08-regras-de-ouro.md).
 
@@ -67,5 +81,5 @@ Detalhes e outras regras no [capítulo 8](docs/08-regras-de-ouro.md).
 
 1. **Seu primeiro PR:** faça um fork, crie uma branch a partir da `dev`, adicione seu nome no fim deste README, commit, push e abra um PR para a `dev`. Siga o [CONTRIBUTING.md](CONTRIBUTING.md).
 2. **Veja o fiscal reclamar:** numa branch, quebre um link de propósito em algum `.md` e abra um PR. A Action vai ficar ❌.
-3. **Tente pular etapas:** abra um PR da sua branch direto para a `main`. A Action de caminho vai bloquear.
+3. **Tente pular etapas:** abra um PR da sua branch direto para a `main`. A Action de caminho vai ficar ❌ para avisar que o caminho está errado.
 4. **Ensine sua IA:** copie o [AGENTS.md](AGENTS.md) para o seu projeto e mostre para o dev do seu time.

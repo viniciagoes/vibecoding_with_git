@@ -10,7 +10,7 @@ Isso é o **GitHub Actions**: robôs que fazem tarefas automaticamente quando al
 
 - **Testes**: roda os testes do projeto em todo PR. Ficou ❌? Algo quebrou.
 - **Qualidade**: confere formatação e erros comuns.
-- **Regras do time**: por exemplo, bloquear um PR que pula etapas.
+- **Regras do time**: por exemplo, avisar quando um PR pula etapas.
 - **Deploy**: quando algo entra na `main`, publica o site sozinho.
 - **Rotinas**: backups, relatórios, lembretes.
 
@@ -20,6 +20,14 @@ Isso é o **GitHub Actions**: robôs que fazem tarefas automaticamente quando al
 - **Na aba Actions** do repositório: o histórico de cada execução. Clique numa execução com ❌ para ver em qual passo falhou e a mensagem de erro.
 
 > **Regra simples: PR com ❌ não está pronto para merge.** Abra o erro, copie a mensagem e peça ajuda para a IA ou para o dev.
+
+## ⚠️ Aviso não é trava
+
+O fiscal robô pode pendurar uma placa vermelha na porta: "este prato não passou na conferência". Mas, se ninguém **trancar a porta**, um cozinheiro apressado ainda consegue levar o prato para o salão.
+
+Sozinha, uma Action é só a placa. O botão de merge continua funcionando mesmo com ❌. Para virar uma porta trancada, o repositório precisa de uma **regra de proteção de branch** dizendo "só aceite o merge se estas verificações estiverem ✅".
+
+Neste repositório isso aconteceu de verdade: o [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) ficou ❌ e foi mergeado mesmo assim. Depois ligamos a trava, e o mesmo atalho foi barrado no [PR #11](https://github.com/viniciagoes/vibecoding_with_git/pull/11). Veja o [capítulo 12](12-protecao-de-branches.md).
 
 ## Como é uma Action por dentro
 
@@ -50,7 +58,7 @@ Este repo tem dois fiscais:
 
 Abra a [aba Actions](https://github.com/viniciagoes/vibecoding_with_git/actions) para ver cada execução.
 
-**Um fiscal em ação:** o [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) tentou levar a `dev` direto para a `main`. Role até o fim dele e veja o ❌ em *Conferir caminho do PR*. Clique em *Details* e leia a mensagem: ela explica o erro e o que fazer. É assim que se lê uma Action que falhou.
+**Um fiscal em ação:** o [PR #2](https://github.com/viniciagoes/vibecoding_with_git/pull/2) tentou levar a `dev` direto para a `main`. Role até o fim dele e veja o ❌ em *Conferir caminho do PR*. Clique em *Details* e leia a mensagem: ela explica o erro e o que fazer. É assim que se lê uma Action que falhou. E repare: mesmo com o ❌, esse PR foi mergeado. Aviso não é trava.
 
 **Experimente:** crie uma branch, quebre um link de propósito em algum `.md`, abra um PR para a `dev` e veja o fiscal reclamar ❌. Depois conserte e veja ficar ✅.
 

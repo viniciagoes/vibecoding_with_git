@@ -42,7 +42,9 @@ Pode apagar o trabalho de outra pessoa sem avisar. Veja o [capítulo 6](06-merge
 
 ### 9. Faz push ou merge direto na `main`
 Se a ferramenta tiver permissão, ela pode fazer.
-**👤 Você:** proíba nas instruções e peça para o dev **proteger as branches** no GitHub (*Settings → Rules*), para que nem você nem a IA consigam pular o PR.
+**👤 Você:** proíba nas instruções e peça para o dev **proteger as branches** no GitHub ([capítulo 12](12-protecao-de-branches.md)), para que nem você nem a IA consigam pular o PR.
+
+> Neste repositório, o dono deu à IA **permissão explícita** para mergear uma série de PRs de exemplo. Mesmo assim, cada um passou pelas verificações e pela trava: a permissão não abre a porta trancada. Permissão é por tarefa e dada por uma pessoa, nunca algo que a IA assume sozinha.
 
 ### 10. Trabalha na branch errada
 Começa a tarefa nova em cima da branch da tarefa anterior, misturando as duas.

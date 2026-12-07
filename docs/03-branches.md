@@ -29,6 +29,16 @@ Curto, minúsculo, com hífen, dizendo o que é: `tipo/o-que-faz`.
 - Terminou → PR → merge → **apaga a branch**.
 - Branch que vive semanas fica cada vez mais diferente da `dev`, e isso vira conflito.
 
+## Faxina: apague a bancada depois de usar
+
+Branch mergeada que fica parada é como bancada suja: ninguém sabe se ainda tem algo importante ali. Depois do merge, apague:
+
+- **No GitHub**: o PR mostra um botão **Delete branch** logo após o merge. Melhor ainda: em **Settings → General**, marque *Automatically delete head branches*, e o GitHub apaga sozinho.
+- **No seu computador**: `git branch -d nome-da-branch`. O `-d` minúsculo só apaga se a branch já foi mergeada. É o jeito seguro.
+- Para sumir com as cópias de branches que já não existem no GitHub: `git fetch --prune`.
+
+Não se preocupe com as fixas: `dev`, `hom` e `main` estão protegidas contra exclusão ([capítulo 12](12-protecao-de-branches.md)).
+
 ## 🛠️ Na prática
 
 ```bash
@@ -45,7 +55,7 @@ git push -u origin feature/login-google   # envia a branch para o GitHub
 
 ## 👀 Veja neste repositório
 
-Abra a [aba Branches](https://github.com/viniciagoes/vibecoding_with_git/branches). Você vai ver as fixas (`main`, `hom`, `dev`) e as branches de tarefas em andamento. Este guia foi escrito na branch `docs/guia-inicial`.
+Abra a [aba Branches](https://github.com/viniciagoes/vibecoding_with_git/branches). Você vai ver as fixas (`main`, `hom`, `dev`) e, de vez em quando, uma branch de tarefa em andamento. Este guia foi escrito na branch `docs/guia-inicial`, que já foi apagada depois do merge. Ela continua registrada no [PR #1](https://github.com/viniciagoes/vibecoding_with_git/pull/1). Este repositório tem a faxina automática ligada.
 
 ## ⚠️ Cuidado com a IA
 
